@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse the Food Corner menu — handcrafted starters, mains, stone-baked pizzas, artisan desserts and drinks." />
+  <title>Menu — Food Corner</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js" defer></script>
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ══════════════════════════════════════ -->
+  <header class="site-nav nav-solid" role="banner">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Food Corner Home">
+        <span class="logo-name">Food Corner</span>
+        <span class="logo-tagline">Colombo's Kitchen</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="reservation.html">Reserve</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="reservation.html" class="btn btn-primary nav-cta" style="padding:.65rem 1.4rem;font-size:.85rem;">
+        Book a Table
+      </a>
+      <button class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-drawer" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="reservation.html">Reserve</a>
+    <a href="contact.html">Contact</a>
+    <a href="reservation.html" class="btn btn-primary drawer-cta">Book a Table</a>
+  </nav>
+
+  <main>
+
+    <!-- ══ PAGE HERO ════════════════════════════════════════ -->
+    <section class="page-hero" aria-label="Menu page header">
+      <div class="page-hero-bg"
+           style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1920&q=80');">
+      </div>
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <h1>Our Menu</h1>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Menu</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ MENU CATEGORY TABS ════════════════════════════════ -->
+    <section class="menu-nav-section" aria-label="Menu category navigation">
+      <div class="menu-tabs" role="tablist">
+        <button class="menu-tab active" data-tab="starters" role="tab" aria-selected="true">
+          <i class="ph ph-leaf"></i> Starters
+        </button>
+        <button class="menu-tab" data-tab="pizzas" role="tab" aria-selected="false">
+          <i class="ph ph-pizza"></i> Pizzas
+        </button>
+        <button class="menu-tab" data-tab="mains" role="tab" aria-selected="false">
+          <i class="ph ph-fork-knife"></i> Mains
+        </button>
+        <button class="menu-tab" data-tab="desserts" role="tab" aria-selected="false">
+          <i class="ph ph-cake"></i> Desserts
+        </button>
+        <button class="menu-tab" data-tab="drinks" role="tab" aria-selected="false">
+          <i class="ph ph-wine"></i> Drinks
+        </button>
+      </div>
+    </section>
+
+    <!-- ══ MENU CONTENT ═════════════════════════════════════ -->
+    <section class="menu-section" aria-label="Menu items">
+      <div class="container">
+
+        <!-- ─── STARTERS ─────────────────────────────────── -->
+        <div class="menu-category active-cat" data-category="starters">
+          <div class="menu-category-title reveal">
+            <span class="section-label">Begin the Journey</span>
+            <h2>Starters</h2>
+            <div class="heading-line heading-line-left"><div class="dot"></div></div>
+          </div>
+
+          <div class="menu-grid">
+
+            <article class="menu-card reveal reveal-delay-1">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=400&q=80"
+                     alt="Garlic Bread with herbs" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Herbed Garlic Bread</h3>
+                  <p>Toasted sourdough, whipped herb butter, roasted garlic, sea salt flakes.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 550</span>
+                  <span class="popular-badge">⭐ Popular</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-2">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=400&q=80"
+                     alt="Bruschetta with tomatoes" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Tomato Bruschetta</h3>
+                  <p>Heirloom tomatoes, basil oil, aged balsamic glaze on grilled rustic bread.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 620</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-3">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&q=80"
+                     alt="Crispy Calamari" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Crispy Calamari</h3>
+                  <p>Lightly breaded squid rings, lemon aioli, fresh chilli flakes, parsley.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 980</span>
+                  <span class="popular-badge">⭐ Popular</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-1">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?w=400&q=80"
+                     alt="Soup of the day" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Chef's Soup</h3>
+                  <p>Changes daily based on market availability. Ask your server for today's offering.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 480</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-2">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80"
+                     alt="Fresh garden salad" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Corner Garden Salad</h3>
+                  <p>Mixed greens, cherry tomatoes, cucumber ribbons, feta, house vinaigrette.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 720</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-3">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1621743478914-cc8a86d7e7b5?w=400&q=80"
+                     alt="Hummus platter" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Mezze Platter</h3>
+                  <p>House hummus, roasted red pepper dip, olives, pickled vegetables, warm pita.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 1,100</span>
+                </div>
+              </div>
+            </article>
+
+          </div><!-- /.menu-grid -->
+        </div><!-- /.starters -->
+
+        <!-- ─── PIZZAS ────────────────────────────────────── -->
+        <div class="menu-category" data-category="pizzas">
+          <div class="menu-category-title reveal">
+            <span class="section-label">From the Stone Oven</span>
+            <h2>Stone-baked Pizzas</h2>
+            <div class="heading-line heading-line-left"><div class="dot"></div></div>
+            <p style="color:var(--clr-warm-grey);margin-top:.5rem;font-size:.9rem;">
+              Our dough is hand-stretched and cold-fermented for 48 hours. Baked at 450°C in our Italian stone oven.
+            </p>
+          </div>
+
+          <div class="menu-grid">
+
+            <article class="menu-card reveal reveal-delay-1">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80"
+                     alt="Margherita pizza" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Margherita Classica</h3>
+                  <p>San Marzano tomato, buffalo mozzarella, fresh basil, extra-virgin olive oil.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 1,650</span>
+                  <span class="popular-badge">⭐ Popular</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-2">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&q=80"
+                     alt="Pepperoni pizza" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Diavola Pepperoni</h3>
+                  <p>Spicy pepperoni, smoked mozzarella, chilli oil, fresh oregano, tomato base.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 1,850</span>
+                  <span class="popular-badge">⭐ Popular</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-3">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1528736235302-52922df5c122?w=400&q=80"
+                     alt="Four cheese pizza" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Quattro Formaggi</h3>
+                  <p>Mozzarella, gorgonzola, taleggio, grana padano, honey drizzle, walnut.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 1,980</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-1">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&q=80"
+                     alt="Vegetarian pizza" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Garden Bianca</h3>
+                  <p>White base, béchamel, roasted courgette, bell peppers, red onion, goat cheese.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 1,750</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-2">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=400&q=80"
+                     alt="BBQ chicken pizza" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Smoky BBQ Chicken</h3>
+                  <p>Slow-roasted chicken, smoky BBQ base, red onion, coriander, smoked cheddar.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 1,920</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-3">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=400&q=80"
+                     alt="Prawn and chilli pizza" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Prawn Arrabbiata</h3>
+                  <p>Spicy arrabbiata base, tiger prawns, capers, lemon zest, parsley, mozzarella.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 2,150</span>
+                  <span class="popular-badge">⭐ Popular</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div><!-- /.pizzas -->
+
+        <!-- ─── MAINS ─────────────────────────────────────── -->
+        <div class="menu-category" data-category="mains">
+          <div class="menu-category-title reveal">
+            <span class="section-label">The Heart of the Menu</span>
+            <h2>Main Courses</h2>
+            <div class="heading-line heading-line-left"><div class="dot"></div></div>
+          </div>
+
+          <div class="menu-grid">
+
+            <article class="menu-card reveal reveal-delay-1">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&q=80"
+                     alt="Pasta carbonara" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Silky Carbonara</h3>
+                  <p>Free-range egg yolk, guanciale, Pecorino Romano, freshly cracked black pepper.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 1,490</span>
+                  <span class="popular-badge">⭐ Popular</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-2">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80"
+                     alt="Smash burger" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Corner Smash Burger</h3>
+                  <p>Double smash patty, caramelised onions, corner sauce, aged cheddar, brioche bun.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 1,380</span>
+                  <span class="popular-badge">⭐ Popular</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-3">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&q=80"
+                     alt="Grilled chicken with salad" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Herb-Grilled Chicken</h3>
+                  <p>Free-range half chicken, chimichurri, roasted potatoes, seasonal greens.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 1,680</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-1">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=400&q=80"
+                     alt="Grilled fish with vegetables" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Pan-Seared Sea Bass</h3>
+                  <p>Local sea bass, saffron butter sauce, caperberry, baby potatoes, wilted spinach.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 2,200</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-2">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1543339494-b4cd4f7ba686?w=400&q=80"
+                     alt="Vegetarian pasta" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Pesto Primavera</h3>
+                  <p>House-made basil pesto, seasonal vegetables, pine nuts, shaved Parmesan, linguine.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 1,250</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-3">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&q=80"
+                     alt="Beef steak with fries" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Corner Ribeye</h3>
+                  <p>250g grain-fed ribeye, red wine jus, duck-fat roasted potatoes, asparagus.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 3,400</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div><!-- /.mains -->
+
+        <!-- ─── DESSERTS ──────────────────────────────────── -->
+        <div class="menu-category" data-category="desserts">
+          <div class="menu-category-title reveal">
+            <span class="section-label">A Sweet Finish</span>
+            <h2>Desserts</h2>
+            <div class="heading-line heading-line-left"><div class="dot"></div></div>
+          </div>
+
+          <div class="menu-grid">
+
+            <article class="menu-card reveal reveal-delay-1">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&q=80"
+                     alt="Chocolate lava cake" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Dark Chocolate Lava</h3>
+                  <p>Belgian chocolate fondant, vanilla ice cream, salted caramel, cocoa crumble.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 890</span>
+                  <span class="popular-badge">⭐ Popular</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-2">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80"
+                     alt="Tiramisu" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Classic Tiramisù</h3>
+                  <p>House-made tiramisù with mascarpone, espresso-soaked ladyfingers, fine cocoa.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 780</span>
+                  <span class="popular-badge">⭐ Popular</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-3">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=400&q=80"
+                     alt="Panna cotta" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Vanilla Panna Cotta</h3>
+                  <p>Set cream, vanilla pod, seasonal berry coulis, candied pistachios.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 720</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-1">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1567206563114-c179706b3cf1?w=400&q=80"
+                     alt="Cheesecake slice" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Baked Cheesecake</h3>
+                  <p>New York-style baked cheesecake, digestive base, passion fruit glaze.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 820</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div><!-- /.desserts -->
+
+        <!-- ─── DRINKS ────────────────────────────────────── -->
+        <div class="menu-category" data-category="drinks">
+          <div class="menu-category-title reveal">
+            <span class="section-label">Sip & Savour</span>
+            <h2>Drinks</h2>
+            <div class="heading-line heading-line-left"><div class="dot"></div></div>
+          </div>
+
+          <div class="menu-grid">
+
+            <article class="menu-card reveal reveal-delay-1">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80"
+                     alt="Fresh fruit mocktail" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Corner Sunrise Mocktail</h3>
+                  <p>Passion fruit, mango, ginger, lime, sparkling water, mint.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 450</span>
+                  <span class="popular-badge">⭐ Popular</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-2">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=400&q=80"
+                     alt="Ceylon iced tea" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Ceylon Iced Tea</h3>
+                  <p>Premium Ceylon tea, lemon, honey, fresh mint, served over ice.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 320</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-3">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400&q=80"
+                     alt="Espresso coffee" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Specialty Coffee</h3>
+                  <p>Single-origin espresso, available as short, long, flat white, or cappuccino.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">From Rs. 280</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="menu-card reveal reveal-delay-1">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1505075106905-fb052892c116?w=400&q=80"
+                     alt="Fresh blended smoothie" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Blended Wellness Smoothie</h3>
+                  <p>Seasonal fruit blend, coconut water, moringa, banana. Nutritious and naturally sweet.</p>
+                </div>
+                <div class="menu-card-bottom">
+                  <span class="menu-price">Rs. 520</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div><!-- /.drinks -->
+
+      </div><!-- /.container -->
+    </section>
+
+    <!-- ══ ALLERGY NOTE ══════════════════════════════════════ -->
+    <section style="background:var(--clr-paper);padding:2.5rem 0;" aria-label="Allergen note">
+      <div class="container text-center reveal">
+        <p style="font-size:.88rem;color:var(--clr-warm-grey);max-width:580px;margin-inline:auto;">
+          <strong style="color:var(--clr-charcoal);">Allergen information:</strong>
+          Please inform your server of any food allergies or dietary requirements.
+          All dishes are prepared in a kitchen that handles nuts, gluten, dairy, eggs, and shellfish.
+          Vegetarian (🌿) and vegan (🌱) options are available — ask your server.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ══════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-name">Food Corner</span>
+          <span class="logo-tagline">Colombo's Kitchen</span>
+          <p>A warm, welcoming space where honest food and great company come together — right in the heart of Colombo.</p>
+          <div class="social-row" style="margin-top:1.5rem;">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#" class="social-btn" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="ph ph-youtube-logo"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="reservation.html">Reservations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html">Starters</a></li>
+            <li><a href="menu.html">Mains</a></li>
+            <li><a href="menu.html">Pizzas</a></li>
+            <li><a href="menu.html">Desserts</a></li>
+            <li><a href="menu.html">Drinks</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Find Us</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <i class="ph ph-map-pin fc-icon"></i>
+              <span>Colombo, Sri Lanka</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="ph ph-phone fc-icon"></i>
+              <span>+94 11 234 5678</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="ph ph-envelope fc-icon"></i>
+              <a href="mailto:edigitallyconnected@gmail.com"
+                 style="color:rgba(255,255,255,.55);font-size:.82rem;word-break:break-all;">
+                edigitallyconnected@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Food Corner. All rights reserved.</p>
+        <p>Crafted with care in Colombo &nbsp;|&nbsp; <a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

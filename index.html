@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Food Corner — A premium dining experience in Colombo, Sri Lanka. Discover handcrafted dishes made with local ingredients." />
+  <title>Food Corner — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Phosphor Icons CDN -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js" defer></script>
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ══════════════════════════════════════ -->
+  <header class="site-nav" role="banner">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Food Corner Home">
+        <span class="logo-name">Food Corner</span>
+        <span class="logo-tagline">Colombo's Kitchen</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservation.html">Reserve</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="reservation.html" class="btn btn-primary nav-cta" style="padding:.65rem 1.4rem;font-size:.85rem;">
+        Book a Table
+      </a>
+
+      <button class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <nav class="nav-drawer" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="reservation.html">Reserve</a>
+    <a href="contact.html">Contact</a>
+    <a href="reservation.html" class="btn btn-primary drawer-cta">Book a Table</a>
+  </nav>
+
+  <main>
+
+    <!-- ══ HERO ════════════════════════════════════════════ -->
+    <section class="hero" aria-label="Welcome to Food Corner">
+      <div class="hero-bg"
+           style="background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1920&q=80');"
+           role="img" aria-label="Freshly crafted margherita pizza">
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <span class="hero-badge">&#10022; Colombo, Sri Lanka</span>
+        <h1>Where Every Bite<br /><em>Tells a Story</em></h1>
+        <p class="hero-sub">
+          Handcrafted dishes rooted in tradition, elevated with passion.
+          From our kitchen to your table — made fresh, every time.
+        </p>
+        <div class="hero-actions">
+          <a href="menu.html" class="btn btn-primary">
+            Explore Our Menu
+            <i class="ph ph-arrow-right"></i>
+          </a>
+          <a href="reservation.html" class="btn btn-ghost">
+            Reserve a Table
+          </a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ══ FEATURED DISHES ════════════════════════════════ -->
+    <section class="featured-section section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="script-label">What We Love</span>
+          <h2 id="featured-heading">Chef's Favourites</h2>
+          <div class="heading-line" style="justify-content:center;">
+            <div class="dot"></div>
+          </div>
+          <p style="max-width:520px;margin:1rem auto 0;color:var(--clr-warm-grey);">
+            Each dish is a conversation between flavour and craft. Here are a few things our
+            kitchen is most proud of.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+
+          <!-- Card 1 -->
+          <article class="food-card reveal reveal-delay-1">
+            <div class="card-img-wrap img-dim-hover">
+              <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80"
+                   alt="Stone-baked Margherita Pizza" loading="lazy" />
+              <span class="card-badge">Chef's Pick</span>
+            </div>
+            <div class="card-body">
+              <h3>Stone-baked Margherita</h3>
+              <p>Buffalo mozzarella, San Marzano tomato base, fresh basil, drizzled with extra-virgin olive oil.</p>
+              <div class="card-footer">
+                <span class="card-price">Rs. 1,650</span>
+                <a href="menu.html" class="card-link">View Menu <i class="ph ph-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="food-card reveal reveal-delay-2">
+            <div class="card-img-wrap img-dim-hover">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80"
+                   alt="Gourmet Corner Burger" loading="lazy" />
+              <span class="card-badge badge-gold">Popular</span>
+            </div>
+            <div class="card-body">
+              <h3>Corner Smash Burger</h3>
+              <p>Double smash patty, caramelised onions, house sauce, aged cheddar on a toasted brioche bun.</p>
+              <div class="card-footer">
+                <span class="card-price">Rs. 1,380</span>
+                <a href="menu.html" class="card-link">View Menu <i class="ph ph-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="food-card reveal reveal-delay-3">
+            <div class="card-img-wrap img-dim-hover">
+              <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600&q=80"
+                   alt="Carbonara Pasta" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <h3>Silky Carbonara</h3>
+              <p>Free-range egg yolk, guanciale, Pecorino Romano, freshly cracked black pepper. Classic done right.</p>
+              <div class="card-footer">
+                <span class="card-price">Rs. 1,490</span>
+                <a href="menu.html" class="card-link">View Menu <i class="ph ph-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="food-card reveal reveal-delay-1">
+            <div class="card-img-wrap img-dim-hover">
+              <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=80"
+                   alt="Chocolate Lava Cake Dessert" loading="lazy" />
+              <span class="card-badge">New</span>
+            </div>
+            <div class="card-body">
+              <h3>Dark Chocolate Lava</h3>
+              <p>Warm Belgian chocolate core, vanilla bean ice cream, salted caramel ribbon, cocoa crumble.</p>
+              <div class="card-footer">
+                <span class="card-price">Rs. 890</span>
+                <a href="menu.html" class="card-link">View Menu <i class="ph ph-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.cards-grid -->
+
+        <div class="text-center mt-lg reveal">
+          <a href="menu.html" class="btn btn-outline">View Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ LOCATION STRIP ══════════════════════════════════ -->
+    <div class="location-strip" aria-label="Quick Info">
+      <div class="container">
+        <div class="location-item reveal">
+          <div class="icon"><i class="ph ph-map-pin"></i></div>
+          <div>
+            <strong>Location</strong>
+            <span>Colombo, Sri Lanka</span>
+          </div>
+        </div>
+        <div class="location-item reveal reveal-delay-1">
+          <div class="icon"><i class="ph ph-clock"></i></div>
+          <div>
+            <strong>Hours</strong>
+            <span>11:00 AM – 10:30 PM Daily</span>
+          </div>
+        </div>
+        <div class="location-item reveal reveal-delay-2">
+          <div class="icon"><i class="ph ph-phone"></i></div>
+          <div>
+            <strong>Reservations</strong>
+            <span>+94 11 234 5678</span>
+          </div>
+        </div>
+        <div class="location-item reveal reveal-delay-3">
+          <div class="icon"><i class="ph ph-star"></i></div>
+          <div>
+            <strong>Rating</strong>
+            <span>4.8 · 1,200+ Reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ STORY / SPLIT SECTION ═══════════════════════════ -->
+    <section class="story-section section" aria-labelledby="story-heading">
+      <div class="container">
+        <div class="story-grid">
+
+          <div class="story-img-wrap reveal">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80"
+                 alt="The warmly lit Food Corner dining room" loading="lazy" />
+            <img class="story-img-accent"
+                 src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=400&q=80"
+                 alt="Head chef at work" loading="lazy" />
+          </div>
+
+          <div class="story-text reveal reveal-delay-1">
+            <span class="section-label">Our Story</span>
+            <span class="script-label">Cooking with Heart</span>
+            <h2 id="story-heading">A Corner Shaped by Passion</h2>
+            <p>
+              Food Corner began in 2010 as a small family dream — a place where neighbours
+              could gather over honest food made with care. What started as twelve tables
+              in a cozy lane has grown into one of Colombo's most beloved dining spots.
+            </p>
+            <p>
+              We source our vegetables from local farms, our spices from the Pettah markets,
+              and our inspiration from the diverse richness of Sri Lankan and Mediterranean
+              culinary traditions.
+            </p>
+            <a href="about.html" class="btn btn-primary mt-md">
+              Our Full Story <i class="ph ph-arrow-right"></i>
+            </a>
+
+            <div class="story-stats">
+              <div class="stat-item">
+                <span class="stat-number">14+</span>
+                <span class="stat-label">Years</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">58</span>
+                <span class="stat-label">Dishes</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">3</span>
+                <span class="stat-label">Head Chefs</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ PROMO BANNER ════════════════════════════════════ -->
+    <section class="promo-section" aria-labelledby="promo-heading">
+      <div class="promo-bg"
+           style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1920&q=80');"
+           role="img" aria-label="Colourful food spread on a dark table">
+      </div>
+      <div class="promo-overlay"></div>
+      <div class="promo-content">
+        <span class="section-label text-white">Limited Time</span>
+        <span class="script-label" style="color:var(--clr-gold);font-size:1.8rem;">Weekend Special</span>
+        <h2 id="promo-heading" class="text-white">Two Courses +<br />a Shared Starter</h2>
+        <p>Every Friday &amp; Saturday evening. Perfect for couples, families, or a well-earned treat. Starting from Rs. 2,400 per person.</p>
+        <a href="reservation.html" class="btn btn-gold">
+          Claim the Offer <i class="ph ph-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ══════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <span class="logo-name">Food Corner</span>
+          <span class="logo-tagline">Colombo's Kitchen</span>
+          <p>A warm, welcoming space where honest food and great company come together — right in the heart of Colombo.</p>
+          <div class="social-row" style="margin-top:1.5rem;">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#" class="social-btn" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="ph ph-youtube-logo"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="reservation.html">Reservations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Menu Categories -->
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html">Starters</a></li>
+            <li><a href="menu.html">Mains</a></li>
+            <li><a href="menu.html">Pizzas</a></li>
+            <li><a href="menu.html">Desserts</a></li>
+            <li><a href="menu.html">Drinks</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4>Find Us</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <i class="ph ph-map-pin fc-icon"></i>
+              <span>Colombo, Sri Lanka</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="ph ph-phone fc-icon"></i>
+              <span>+94 11 234 5678</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="ph ph-envelope fc-icon"></i>
+              <a href="mailto:edigitallyconnected@gmail.com"
+                 style="color:rgba(255,255,255,.55);font-size:.82rem;word-break:break-all;">
+                edigitallyconnected@gmail.com
+              </a>
+            </li>
+            <li class="footer-contact-item">
+              <i class="ph ph-clock fc-icon"></i>
+              <span>Daily, 11:00 AM – 10:30 PM</span>
+            </li>
+          </ul>
+        </div>
+
+      </div><!-- /.footer-grid -->
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Food Corner. All rights reserved.</p>
+        <p>Crafted with care in Colombo &nbsp;|&nbsp; <a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Food Corner in Colombo, Sri Lanka. Find us on Galle Road, email us, or message on social media." />
+  <title>Contact — Food Corner</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js" defer></script>
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ══════════════════════════════════════ -->
+  <header class="site-nav nav-solid" role="banner">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Food Corner Home">
+        <span class="logo-name">Food Corner</span>
+        <span class="logo-tagline">Colombo's Kitchen</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservation.html">Reserve</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <a href="reservation.html" class="btn btn-primary nav-cta" style="padding:.65rem 1.4rem;font-size:.85rem;">
+        Book a Table
+      </a>
+      <button class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-drawer" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="reservation.html">Reserve</a>
+    <a href="contact.html">Contact</a>
+    <a href="reservation.html" class="btn btn-primary drawer-cta">Book a Table</a>
+  </nav>
+
+  <main>
+
+    <!-- ══ PAGE HERO ════════════════════════════════════════ -->
+    <section class="page-hero" aria-label="Contact page header image">
+      <div class="page-hero-bg"
+           style="background-image: url('https://images.unsplash.com/photo-1428515613728-6b4607e44363?w=1920&q=80');">
+      </div>
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <h1>Get in Touch</h1>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Contact</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ CONTACT INFO + MAP ════════════════════════════════ -->
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Info Card -->
+          <div class="contact-info-card reveal">
+            <span class="section-label">We'd love to hear from you</span>
+            <h2 id="contact-heading">Find Us &amp; Reach Out</h2>
+            <p>
+              Whether you have a question about our menu, want to discuss an event,
+              or simply want to say hello — our team is here for you. Pop in, call us,
+              or drop a message below.
+            </p>
+
+            <div class="contact-items">
+
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="ph ph-map-pin"></i></div>
+                <div class="contact-item-text">
+                  <strong>Visit Us</strong>
+                  <span>Colombo, Sri Lanka</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="ph ph-phone"></i></div>
+                <div class="contact-item-text">
+                  <strong>Call Us</strong>
+                  <a href="tel:+94112345678">+94 11 234 5678</a>
+                  <span style="font-size:.82rem;color:var(--clr-warm-grey);">Mon–Sun, 10 AM – 9 PM</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="ph ph-envelope-simple"></i></div>
+                <div class="contact-item-text">
+                  <strong>Email Us</strong>
+                  <a href="mailto:edigitallyconnected@gmail.com">
+                    edigitallyconnected@gmail.com
+                  </a>
+                  <span style="font-size:.82rem;color:var(--clr-warm-grey);">We reply within 4 hours</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="ph ph-clock"></i></div>
+                <div class="contact-item-text">
+                  <strong>Opening Hours</strong>
+                  <span>Mon–Thu: 11:00 AM – 10:00 PM</span>
+                  <span>Fri–Sat: 10:00 AM – 10:30 PM</span>
+                  <span>Sunday: 10:00 AM – 9:30 PM</span>
+                </div>
+              </div>
+
+            </div><!-- /.contact-items -->
+
+            <!-- Social Links -->
+            <div class="contact-social" style="margin-top:2rem;padding-top:2rem;border-top:1px solid var(--clr-border);">
+              <h3>Follow Our Kitchen</h3>
+              <div class="contact-social-row">
+                <a href="#" class="contact-social-btn" aria-label="Facebook">
+                  <i class="ph ph-facebook-logo"></i> Facebook
+                </a>
+                <a href="#" class="contact-social-btn" aria-label="Instagram">
+                  <i class="ph ph-instagram-logo"></i> Instagram
+                </a>
+                <a href="#" class="contact-social-btn" aria-label="TikTok">
+                  <i class="ph ph-tiktok-logo"></i> TikTok
+                </a>
+                <a href="#" class="contact-social-btn" aria-label="YouTube">
+                  <i class="ph ph-youtube-logo"></i> YouTube
+                </a>
+              </div>
+            </div>
+
+          </div><!-- /.contact-info-card -->
+
+          <!-- Map Embed -->
+          <div class="reveal reveal-delay-1">
+            <div class="map-wrap">
+              <!--
+                Embedded Google Maps showing Colombo, Sri Lanka.
+                This is a static embed using Maps Embed API (no key required for basic use).
+              -->
+              <iframe
+                title="Food Corner location on Google Maps"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.0348786748545!2d79.84893117477116!3d6.895609993106655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae25934e6a3a4c9%3A0x7b13e5c2e2c8f7f!2sGalle%20Rd%2C%20Colombo%2003%2C%20Sri%20Lanka!5e0!3m2!1sen!2sus!4v1708000000000!5m2!1sen!2sus"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                aria-label="Map showing Food Corner location in Colombo, Sri Lanka">
+              </iframe>
+            </div>
+
+            <!-- Getting Here note -->
+            <div style="margin-top:1.5rem;padding:1.25rem 1.5rem;background:var(--clr-white);border-radius:var(--radius-md);box-shadow:var(--shadow-card);">
+              <h4 style="font-size:.9rem;margin-bottom:.75rem;display:flex;align-items:center;gap:.5rem;">
+                <i class="ph ph-car" style="color:var(--clr-gold);"></i>
+                Getting Here
+              </h4>
+              <ul style="font-size:.88rem;color:var(--clr-warm-grey);display:flex;flex-direction:column;gap:.5rem;line-height:1.7;">
+                <li>🚌 <strong style="color:var(--clr-charcoal);">Bus:</strong> Routes 100, 101, 138 — alight at Galle Road/Kollupitiya stop.</li>
+                <li>🚍 <strong style="color:var(--clr-charcoal);">Tuk-tuk:</strong> Ask for "Colombo 03" — well-known area.</li>
+                <li>🚗 <strong style="color:var(--clr-charcoal);">Parking:</strong> Street parking available. Municipal car park 150m away.</li>
+              </ul>
+            </div>
+          </div><!-- /.map wrapper -->
+
+        </div><!-- /.contact-grid -->
+      </div>
+    </section>
+
+    <!-- ══ CONTACT FORM ══════════════════════════════════════ -->
+    <section class="contact-form-section" aria-labelledby="contact-form-heading">
+      <div class="container">
+        <div class="contact-form-wrap reveal">
+          <span class="section-label">Drop a Message</span>
+          <h2 id="contact-form-heading">We'll Write Back</h2>
+          <p>Have a question, a suggestion, or a compliment? Use the form below and we'll get back to you within a few hours.</p>
+
+          <form class="fc-form" novalidate aria-label="Contact form" style="margin-top:2rem;">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ct-name">Your Name</label>
+                <input type="text" id="ct-name" name="name"
+                       placeholder="Priya Jayawardena" autocomplete="name" required />
+              </div>
+              <div class="form-group">
+                <label for="ct-email">Email Address</label>
+                <input type="email" id="ct-email" name="email"
+                       placeholder="you@email.com" autocomplete="email" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="ct-subject">Subject</label>
+              <select id="ct-subject" name="subject">
+                <option value="" disabled selected>What is this about?</option>
+                <option>General Enquiry</option>
+                <option>Reservation Question</option>
+                <option>Feedback / Compliment</option>
+                <option>Private Event / Catering</option>
+                <option>Media &amp; Press</option>
+                <option>Partnership</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="ct-msg">Your Message</label>
+              <textarea id="ct-msg" name="message" rows="6"
+                        placeholder="Tell us what's on your mind…" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit" style="max-width:280px;">
+              <i class="ph ph-paper-plane-tilt"></i>
+              Send Message
+            </button>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ INSTAGRAM FEED TEASER ════════════════════════════ -->
+    <section style="background:var(--clr-paper);padding:var(--sp-lg) 0;" aria-label="Instagram feed preview">
+      <div class="container text-center reveal" style="margin-bottom:2rem;">
+        <span class="section-label">Follow Along</span>
+        <h2 style="font-size:1.8rem;">@foodcornercmb</h2>
+        <p style="color:var(--clr-warm-grey);margin-top:.5rem;">
+          Peek behind the kitchen curtain on Instagram.
+        </p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px;max-width:720px;margin-inline:auto;" role="list">
+        <a href="#" style="overflow:hidden;display:block;aspect-ratio:1;" role="listitem" aria-label="Instagram photo 1">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=300&q=70" alt="Pizza from our stone oven" loading="lazy"
+               style="width:100%;height:100%;object-fit:cover;transition:transform .4s;display:block;"
+               onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'" />
+        </a>
+        <a href="#" style="overflow:hidden;display:block;aspect-ratio:1;" role="listitem" aria-label="Instagram photo 2">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300&q=70" alt="Corner Smash Burger" loading="lazy"
+               style="width:100%;height:100%;object-fit:cover;transition:transform .4s;display:block;"
+               onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'" />
+        </a>
+        <a href="#" style="overflow:hidden;display:block;aspect-ratio:1;" role="listitem" aria-label="Instagram photo 3">
+          <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=300&q=70" alt="Chocolate lava dessert" loading="lazy"
+               style="width:100%;height:100%;object-fit:cover;transition:transform .4s;display:block;"
+               onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'" />
+        </a>
+        <a href="#" style="overflow:hidden;display:block;aspect-ratio:1;" role="listitem" aria-label="Instagram photo 4">
+          <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=300&q=70" alt="Silky carbonara pasta" loading="lazy"
+               style="width:100%;height:100%;object-fit:cover;transition:transform .4s;display:block;"
+               onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'" />
+        </a>
+        <a href="#" style="overflow:hidden;display:block;aspect-ratio:1;" role="listitem" aria-label="Instagram photo 5">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=300&q=70" alt="Our dining room at dinner" loading="lazy"
+               style="width:100%;height:100%;object-fit:cover;transition:transform .4s;display:block;"
+               onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'" />
+        </a>
+        <a href="#" style="overflow:hidden;display:block;aspect-ratio:1;" role="listitem" aria-label="Instagram photo 6">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=300&q=70" alt="Chef plating a dish" loading="lazy"
+               style="width:100%;height:100%;object-fit:cover;transition:transform .4s;display:block;"
+               onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'" />
+        </a>
+      </div>
+
+      <div class="text-center" style="margin-top:2rem;">
+        <a href="#" class="btn btn-outline">
+          <i class="ph ph-instagram-logo"></i>
+          Follow @foodcornercmb
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ══════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-name">Food Corner</span>
+          <span class="logo-tagline">Colombo's Kitchen</span>
+          <p>A warm, welcoming space where honest food and great company come together — right in the heart of Colombo.</p>
+          <div class="social-row" style="margin-top:1.5rem;">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#" class="social-btn" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="ph ph-youtube-logo"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="reservation.html">Reservations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html">Starters</a></li>
+            <li><a href="menu.html">Mains</a></li>
+            <li><a href="menu.html">Pizzas</a></li>
+            <li><a href="menu.html">Desserts</a></li>
+            <li><a href="menu.html">Drinks</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Find Us</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <i class="ph ph-map-pin fc-icon"></i>
+              <span>Colombo, Sri Lanka</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="ph ph-phone fc-icon"></i>
+              <span>+94 11 234 5678</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="ph ph-envelope fc-icon"></i>
+              <a href="mailto:edigitallyconnected@gmail.com"
+                 style="color:rgba(255,255,255,.55);font-size:.82rem;word-break:break-all;">
+                edigitallyconnected@gmail.com
+              </a>
+            </li>
+            <li class="footer-contact-item">
+              <i class="ph ph-clock fc-icon"></i>
+              <span>Daily, 11:00 AM – 10:30 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Food Corner. All rights reserved.</p>
+        <p>Crafted with care in Colombo &nbsp;|&nbsp; <a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
